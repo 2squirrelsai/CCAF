@@ -1,0 +1,54 @@
+{
+  "name": "CCA-F Study Guide",
+  "short_name": "CCA-F",
+  "description": "Anthropic Certified Claude Associate – Foundations interactive study guide with practice exams, labs, flashcards, and gamification.",
+  "start_url": "./CCA-F_Study_Guide.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f0f1a",
+  "theme_color": "#cc785c",
+  "lang": "en-US",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Practice Exam",
+      "short_name": "Exam",
+      "description": "Launch a timed practice exam",
+      "url": "./CCA-F_Study_Guide.html#exam"
+    },
+    {
+      "name": "Flashcards",
+      "short_name": "Cards",
+      "description": "Review flashcards",
+      "url": "./CCA-F_Study_Guide.html#flashcards"
+    }
+  ]
+}
